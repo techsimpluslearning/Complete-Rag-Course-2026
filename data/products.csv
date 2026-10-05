@@ -1,0 +1,8 @@
+sku,product,line,price_inr,launched,warranty_months
+CS-100,CloudSync Starter,Cloud,2499,2019-04-01,12
+CS-500,CloudSync Business,Cloud,8999,2020-08-15,24
+PW-200,PulseWatch 2,Devices,6499,2022-11-10,12
+PW-300,PulseWatch Pro,Devices,11999,2024-09-05,24
+NH-100,NimbusHub Mini,Devices,4299,2023-02-20,12
+DA-010,DevAssist Individual,Services,1999,2021-06-01,12
+DA-050,DevAssist Team,Services,14999,2021-06-01,12

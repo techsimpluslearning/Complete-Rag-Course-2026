@@ -1,0 +1,14 @@
+dotenv
+langchain
+langchain-groq
+langgraph
+pymupdf
+pypdf
+cohere
+langchain-community 
+beautifulsoup4
+langchain-huggingface
+sentence-transformers
+
+langchain-cohere
+langchain-nimble

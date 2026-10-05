@@ -1,0 +1,27 @@
+[
+  {
+    "question": "How do I cancel my subscription?",
+    "answer": "Open Settings, then Billing, then Cancel plan. Access continues until the end of the paid period. Refunds are not issued for partial months.",
+    "category": "billing"
+  },
+  {
+    "question": "What is the refund window?",
+    "answer": "Hardware can be returned within 14 days of delivery if unopened. Software subscriptions are refundable within 7 days of the first charge.",
+    "category": "billing"
+  },
+  {
+    "question": "Does PulseWatch work with iPhone?",
+    "answer": "Yes. PulseWatch 2 and PulseWatch Pro both pair with iOS 15 and above through the TechCorp Health app.",
+    "category": "devices"
+  },
+  {
+    "question": "How long is the warranty?",
+    "answer": "Twelve months on all hardware, extended to twenty-four months on PulseWatch Pro and CloudSync Business.",
+    "category": "devices"
+  },
+  {
+    "question": "Where is my data stored?",
+    "answer": "CloudSync data is stored in Mumbai (ap-south-1) and replicated to Singapore for disaster recovery. Data never leaves those two regions.",
+    "category": "security"
+  }
+]

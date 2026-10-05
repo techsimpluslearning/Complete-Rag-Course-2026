@@ -1,0 +1,19 @@
+TechCorp India was founded in Pune in 2016 by Ananya Rao and Vikram Shetty.
+It started as a two-person consulting shop building internal tools for logistics companies.
+
+The company now employs 480 people across three offices: Pune (engineering and support),
+Bengaluru (sales), and a small research team in Hyderabad that works on on-device models.
+
+TechCorp sells four product lines. CloudSync is a file synchronisation and backup service
+for small businesses. PulseWatch is a fitness wearable. NimbusHub is a home automation hub.
+DevAssist is a developer productivity extension sold as a yearly subscription.
+
+Support runs from 9am to 9pm IST, seven days a week. Enterprise customers on the Platinum
+plan get a dedicated engineer and a two-hour response guarantee at any hour.
+
+The company was profitable for the first time in the 2024 financial year. Revenue grew
+every quarter of 2025, and the Cloud line overtook Devices as the largest single source
+of revenue in the third quarter.
+
+TechCorp has never taken venture funding. It is owned by the two founders and an employee
+share trust that holds 22 percent.
